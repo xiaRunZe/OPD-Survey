@@ -1,46 +1,102 @@
 # 📚 arXiv 新论文（自动拉取）
 
-> 拉取时间：2026-12-01 15:30 GMT+8
+> 拉取时间：2026-12-02 19:37 GMT+8
 
 
-**共 32 篇**
+**共 28 篇**
 
 | # | arXiv | 标题 | 类别 | 匹配关键词 |
 |---|-------|------|------|-----------|
-| 1 | [2611.40952](https://arxiv.org/abs/2611.40952) | Progress-Aware On-Policy Distillation for Multimodal Agents | 🖼️ 多模态 | on-policy distillation |
-| 2 | [2611.40583](https://arxiv.org/abs/2611.40583) | Decoupled Visual On-Policy Self-Distillation | 🖼️ 多模态 | on-policy self-distillation |
-| 3 | [2611.40408](https://arxiv.org/abs/2611.40408) | Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents vi… | 🔬 白盒OPD | self-distillation |
-| 4 | [2611.39838](https://arxiv.org/abs/2611.39838) | Rethinking On-Policy Distillation in Diffusion Models: Phenomenology and Insight… | 🖼️ 多模态 | on-policy distillation |
-| 5 | [2611.39664](https://arxiv.org/abs/2611.39664) | RubricSearch: Learning Multimodal Agentic Search from Rubric Rewards and Experie… | 🖼️ 多模态 | self-distillation |
-| 6 | [2611.38593](https://arxiv.org/abs/2611.38593) | Proximity over Strength in On-Policy Distillation: Evidence from Teacher Swaps i… | 📌 其他 | on-policy distillation |
-| 7 | [2611.38242](https://arxiv.org/abs/2611.38242) | LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks | 🤖 Agent | on-policy distillation |
-| 8 | [2611.38015](https://arxiv.org/abs/2611.38015) | Look Before You LEAP: Mitigating the Imitation Gap in Privileged Vision On-Polic… | 🖼️ 多模态 | on-policy distillation |
-| 9 | [2611.37390](https://arxiv.org/abs/2611.37390) | Don&#39;t Model the Price, Model the Investors: Price Forecasting through Agent … | 🤖 Agent | on-policy distillation |
-| 10 | [2611.36990](https://arxiv.org/abs/2611.36990) | Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning | 🖼️ 多模态 | on-policy distillation |
-| 11 | [2611.36826](https://arxiv.org/abs/2611.36826) | More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Priv… | 📌 其他 | on-policy distillation |
-| 12 | [2611.36091](https://arxiv.org/abs/2611.36091) | TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in S… | 🤖 Agent | policy distillation |
-| 13 | [2611.36016](https://arxiv.org/abs/2611.36016) | AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains | 📌 其他 | OPSD |
-| 14 | [2611.35936](https://arxiv.org/abs/2611.35936) | On-Policy Self-Distillation Does Not Require Verified Privileged Information | 📌 其他 | on-policy self-distillation |
-| 15 | [2611.35669](https://arxiv.org/abs/2611.35669) | Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning | 🔬 白盒OPD | self-distill |
-| 16 | [2611.35321](https://arxiv.org/abs/2611.35321) | Verifying Visual Claims Step by Step for On-Policy Distillation | 🖼️ 多模态 | on-policy distillation |
-| 17 | [2611.34756](https://arxiv.org/abs/2611.34756) | Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Dis… | 🤖 Agent | on-policy distillation |
-| 18 | [2611.34721](https://arxiv.org/abs/2611.34721) | Privileged On-Policy Distillation for Calibrated Alzheimer&#39;s Diagnosis With … | 📌 其他 | on-policy distillation |
-| 19 | [2611.34700](https://arxiv.org/abs/2611.34700) | Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing | 🖼️ 多模态 | on-policy distillation |
-| 20 | [2611.34446](https://arxiv.org/abs/2611.34446) | PreserveReward: Reliable Consistency Reward Modeling for Image Editing via Dual-… | 🖼️ 多模态 | on-policy self-distillation |
-| 21 | [2611.34397](https://arxiv.org/abs/2611.34397) | Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from… | 🖼️ 多模态 | on-policy distillation |
-| 22 | [2611.33937](https://arxiv.org/abs/2611.33937) | InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Followin… | 📌 其他 | on-policy distillation |
-| 23 | [2611.33861](https://arxiv.org/abs/2611.33861) | OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Disti… | ♻️ OPSD | on-policy distillation |
-| 24 | [2611.32515](https://arxiv.org/abs/2611.32515) | Branch and Consolidate: A Unified Recipe for Multi-Teacher On-Policy Distillatio… | 📌 其他 | on-policy distillation |
-| 25 | [2611.32472](https://arxiv.org/abs/2611.32472) | STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruct… | 🖼️ 多模态 | on-policy distillation |
-| 26 | [2611.32463](https://arxiv.org/abs/2611.32463) | Describe, Don&#39;t Ask: Caption-Driven On-Policy Distillation for Fine-Grained … | 🖼️ 多模态 | on-policy distillation |
-| 27 | [2611.32452](https://arxiv.org/abs/2611.32452) | The Teacher Is Already Inside: Self-Distilling Looped Language Models Beyond The… | 🔬 白盒OPD | self-distill |
-| 28 | [2611.32292](https://arxiv.org/abs/2611.32292) | VC-OPD: Learning to See What Matters via Visual Cue On-Policy Self-Distillation | 🖼️ 多模态 | on-policy self-distillation |
-| 29 | [2611.32131](https://arxiv.org/abs/2611.32131) | Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distill… | 📌 其他 | on-policy distillation |
-| 30 | [2611.31969](https://arxiv.org/abs/2611.31969) | DexOPD: Dual-Extrapolation On-Policy Distillation for Diffusion Models | 🖼️ 多模态 | on-policy distillation |
-| 31 | [2611.31932](https://arxiv.org/abs/2611.31932) | Contrastive On-Policy Self-Distillation for LLM Unlearning | 📌 其他 | on-policy self-distillation |
-| 32 | [2611.31257](https://arxiv.org/abs/2611.31257) | scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation | 📌 其他 | on-policy self-distillation |
+| 1 | [2612.01875](https://arxiv.org/abs/2612.01875) | Time-Reversal On-Policy Distillation for Video LLMs | ♻️ OPSD | on-policy distillation |
+| 2 | [2612.01698](https://arxiv.org/abs/2612.01698) | CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation | 🖼️ 多模态 | on-policy distillation |
+| 3 | [2612.01081](https://arxiv.org/abs/2612.01081) | Student Decisions Also Matter in On-Policy Distillation | 📌 其他 | on-policy distillation |
+| 4 | [2612.00724](https://arxiv.org/abs/2612.00724) | RAVO: Reliability-Aware Visual On-Policy Distillation | 🖼️ 多模态 | on-policy distillation |
+| 5 | [2612.00078](https://arxiv.org/abs/2612.00078) | AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Rep… | 🤖 Agent | on-policy distillation |
+| 6 | [2611.40952](https://arxiv.org/abs/2611.40952) | Progress-Aware On-Policy Distillation for Multimodal Agents | 🖼️ 多模态 | on-policy distillation |
+| 7 | [2611.40583](https://arxiv.org/abs/2611.40583) | Decoupled Visual On-Policy Self-Distillation | 🖼️ 多模态 | on-policy self-distillation |
+| 8 | [2611.40408](https://arxiv.org/abs/2611.40408) | Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents vi… | 🔬 白盒OPD | self-distillation |
+| 9 | [2611.39838](https://arxiv.org/abs/2611.39838) | Rethinking On-Policy Distillation in Diffusion Models: Phenomenology and Insight… | 🖼️ 多模态 | on-policy distillation |
+| 10 | [2611.39664](https://arxiv.org/abs/2611.39664) | RubricSearch: Learning Multimodal Agentic Search from Rubric Rewards and Experie… | 🖼️ 多模态 | self-distillation |
+| 11 | [2611.38593](https://arxiv.org/abs/2611.38593) | Proximity over Strength in On-Policy Distillation: Evidence from Teacher Swaps i… | 📌 其他 | on-policy distillation |
+| 12 | [2611.38242](https://arxiv.org/abs/2611.38242) | LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks | 🤖 Agent | on-policy distillation |
+| 13 | [2611.38015](https://arxiv.org/abs/2611.38015) | Look Before You LEAP: Mitigating the Imitation Gap in Privileged Vision On-Polic… | 🖼️ 多模态 | on-policy distillation |
+| 14 | [2611.37390](https://arxiv.org/abs/2611.37390) | Don&#39;t Model the Price, Model the Investors: Price Forecasting through Agent … | 🤖 Agent | on-policy distillation |
+| 15 | [2611.36990](https://arxiv.org/abs/2611.36990) | Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning | 🖼️ 多模态 | on-policy distillation |
+| 16 | [2611.36826](https://arxiv.org/abs/2611.36826) | More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Priv… | 📌 其他 | on-policy distillation |
+| 17 | [2611.36091](https://arxiv.org/abs/2611.36091) | TAPD: TTS-Guided Acoustic Policy Distillation for Paralinguistic Generation in S… | 🤖 Agent | policy distillation |
+| 18 | [2611.36016](https://arxiv.org/abs/2611.36016) | AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains | 📌 其他 | OPSD |
+| 19 | [2611.35936](https://arxiv.org/abs/2611.35936) | On-Policy Self-Distillation Does Not Require Verified Privileged Information | 📌 其他 | on-policy self-distillation |
+| 20 | [2611.35669](https://arxiv.org/abs/2611.35669) | Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning | 🔬 白盒OPD | self-distill |
+| 21 | [2611.35321](https://arxiv.org/abs/2611.35321) | Verifying Visual Claims Step by Step for On-Policy Distillation | 🖼️ 多模态 | on-policy distillation |
+| 22 | [2611.34756](https://arxiv.org/abs/2611.34756) | Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Dis… | 🤖 Agent | on-policy distillation |
+| 23 | [2611.34721](https://arxiv.org/abs/2611.34721) | Privileged On-Policy Distillation for Calibrated Alzheimer&#39;s Diagnosis With … | 📌 其他 | on-policy distillation |
+| 24 | [2611.34700](https://arxiv.org/abs/2611.34700) | Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing | 🖼️ 多模态 | on-policy distillation |
+| 25 | [2611.34446](https://arxiv.org/abs/2611.34446) | PreserveReward: Reliable Consistency Reward Modeling for Image Editing via Dual-… | 🖼️ 多模态 | on-policy self-distillation |
+| 26 | [2611.34397](https://arxiv.org/abs/2611.34397) | Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from… | 🖼️ 多模态 | on-policy distillation |
+| 27 | [2611.33937](https://arxiv.org/abs/2611.33937) | InstructTTS-OPD: On-Policy Distillation for Multi-Objective Instruction-Followin… | 📌 其他 | on-policy distillation |
+| 28 | [2611.33861](https://arxiv.org/abs/2611.33861) | OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Disti… | ♻️ OPSD | on-policy distillation |
 
 ---
+
+## Time-Reversal On-Policy Distillation for Video LLMs
+
+- **arXiv**: [2612.01875](https://arxiv.org/abs/2612.01875)
+- **类别**: ♻️ OPSD（OPSD / 调度）
+- **匹配关键词**: on-policy distillation
+- **作者**: 
+- **提交日期**: 
+- **主分类**: 
+
+### Abstract
+Video language models (Video-LLMs) are becoming increasingly important for understanding and reasoning about visual information, supporting applications such as video question answering, video captioning, and event recognition. While they have become increasingly capable of recognizing objects, scenes, and individual actions in videos, understanding how these events unfold over time remains challenging. In particular, they often struggle to distinguish a video from the same video played backwards, revealing a weakness in their ability to capture temporal directionality. We observe that Video-LLMs encode temporal direction information in their intermediate hidden representations, yet fail to reliably express it in their predictions. To address this, we employ temporal reversal as a source of counterfactual supervision: by considering a video alongside its exact reversal, we encourage the model to distinguish predictions associated with the correct temporal ordering from those associated with the opposite ordering. We propose time-reversal on-
+
+## CP-MOPD: Consensus Policy-Guided Multimodal Multi-Expert On-Policy Distillation
+
+- **arXiv**: [2612.01698](https://arxiv.org/abs/2612.01698)
+- **类别**: 🖼️ 多模态（多模态 OPD）
+- **匹配关键词**: on-policy distillation
+- **作者**: 
+- **提交日期**: 
+- **主分类**: 
+
+### Abstract
+Multi-Teacher On-Policy Distillation (MOPD) transfers knowledge through supervision from domain experts on student-generated trajectories, but unreliable teacher guidance and policy conflicts among experts may hinder effective cross-domain capability integration. To address these challenges, we propose Consensus Policy-Guided Multi-Expert On-Policy Distillation (CP-MOPD), combining expertise-aware dynamic teacher selection with consensus-guided token masking. At each token position, CP-MOPD selects the expert with the strongest alignment between its expertise and teaching directions, while filtering supervision based on cross-expert teaching consistency and positive expertise alignment. This enables different experts to supervise interleaved tokens within the same student-generated trajectory, facilitating fine-grained cross-domain knowledge transfer. To validate our method, we construct two MLLM teachers specializing in global visual reasoning for STEM tasks and local detail recognition for fine-grained perception, respectively, enhanced with recoverable privileged visual information. Experiments on Qwen3-VL-4B and Qwen3-VL-8B demonstrate consistent improvements over their base models in visual STEM reasoning, fine-grained visual perception, and general visual understanding. Further analysis shows that distillation performance improves even when approximately 60% of token-level supervision is masked, highlighting the importance of supervision quality in multi-teacher on-policy distillation.
+
+## Student Decisions Also Matter in On-Policy Distillation
+
+- **arXiv**: [2612.01081](https://arxiv.org/abs/2612.01081)
+- **类别**: 📌 其他（其他 / 待人工分类）
+- **匹配关键词**: on-policy distillation
+- **作者**: 
+- **提交日期**: 
+- **主分类**: 
+
+### Abstract
+On-policy distillation (OPD) has emerged as an effective approach for large language model (LLM) self-improvement. However, we identify a overlooked issue: OPD can degrade the student&#39;s existing competence. On cases where the student can solve correctly, teacher lead the students to make errors after OPD, hence degrading capabilities the student possessed before distillation. To address this, we propose Selective Self-Anchoring (SSA), a simple yet effective method that protects the student&#39;s existing capability. SSA identifies trajectories where the student already produces correct answers, then localizes tokens at which the teacher assigns lower probability than the student, which indicates disagreement with the student&#39;s choices. At these positions, SSA adaptively generates a resistance proportional to divergence between teacher and student, reducing the teacher&#39;s learning pressure where it conflicts with the student&#39;s competence. Extensive experiments on math reasoning tasks across various teacher-student size pairs show that compared to baselines, SSA reduces the loss of the student&#39;s existing capabilities during distillation while acquiring more new knowledge, and achieves better performance on multiple test benchmarks.
+
+## RAVO: Reliability-Aware Visual On-Policy Distillation
+
+- **arXiv**: [2612.00724](https://arxiv.org/abs/2612.00724)
+- **类别**: 🖼️ 多模态（多模态 OPD）
+- **匹配关键词**: on-policy distillation
+- **作者**: 
+- **提交日期**: 
+- **主分类**: 
+
+### Abstract
+Visual on-policy distillation transfers fine-grained perceptual knowledge from a teacher with privileged regional evidence to a student that observes the full image. However, visual privilege does not guarantee effective teacher guidance for every question. The teacher&#39;s visual input advantage over the student may not translate into effective distillation guidance, and confidently incorrect predictions can induce strong but misleading updates. Thus we propose RAVO, Reliability-Aware Visual On-Policy Distillation, a framework that strengthens privileged teachers and regulates the transfer of their guidance. RAVO independently verifies positive and negative teacher responses under privileged and corrupted visual inputs, along with student responses under full-image input. Verified rewards reinforce the positive teacher&#39;s exploitation of regional evidence, while the three empirical success rates guide reliability-aware gating. Adaptive weighting scales accepted distillation according to positive-teacher success and adjusts student RLVR according to student success. Teacher guidance is transferred through distribution alignment on student-generated prefixes, while student RLVR provides task feedback independently of gate admission. Experiments demonstrate the effectiveness of RAVO, with improved aggregate performance over the visual distillation baselines. Code is available at $\href{this https URL}{this https URL}$.
+
+## AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay
+
+- **arXiv**: [2612.00078](https://arxiv.org/abs/2612.00078)
+- **类别**: 🤖 Agent（Agent 应用）
+- **匹配关键词**: on-policy distillation
+- **作者**: 
+- **提交日期**: 
+- **主分类**: 
+
+### Abstract
+On-policy distillation (OPD) trains a student on its own samples with dense supervision from a teacher, but for multi-turn agents every update must interact with the environment. Prefix replay avoids this cost. It replays histories recorded by the teacher, lets the student generate output for the current turn only, and queries the teacher at each token position. Each replayed state, however, joins two segments from different sources: the replayed history may be one the student would rarely reach, and the teacher may assign low probability to the tokens the student has already generated in that turn. We propose AdaOPD, an adaptive on-policy distillation method for multi-turn agents trained with prefix replay. Its adaptivity has two components: adaptive history sampling decides which replayed histories the student trains on, and adaptive token weighting scales supervision at each position in the student&#39;s output for the current turn. Both components follow from a KL projection over states that pair a replayed history with the tokens already generated in the current turn, whose solution factorizes into a history weight, a tempered student-to-teacher likelihood ratio on recorded teacher outputs, and a token-prefix weight, a tempered teacher-to-student ratio on the student&#39;s preceding tokens. The history weight decides which records are replayed and the token-prefix weight scales per-token KL supervision. We evaluate AdaOPD on mathematical reasoning with a Python interpreter, distilling Qwen3-30B-A3B-Instruct into Qwen3-8B. AdaOPD achieves a state-of-the-art macro-average accuracy across six benchmarks. Including the amortized cost of replay-pool scoring, AdaOPD reduces rollout time per update by an estimated 75% compared with fully online OPD.
 
 ## Progress-Aware On-Policy Distillation for Multimodal Agents
 
@@ -317,111 +373,3 @@ Instruction-following text-to-speech (Instruct-TTS) renders a target transcript 
 
 ### Abstract
 Audio-visual understanding requires perceptual grounding, temporal understanding, and semantic inference. Multi-teacher distillation can consolidate these capabilities, but direct probability matching does not explicitly capture teacher prediction changes across audio-visual conditions. We introduce OmniMeld, a multi-teacher on-policy distillation method that integrates domain expertise through modality-response-guided distribution matching. We train four teachers covering grounding and correspondence, temporal dynamics and event structure, causal and inferential reasoning, and contextual and holistic understanding. Each sample is routed to its corresponding teacher for supervision conditioned on student-generated answer prefixes. We derive transport costs from teacher prediction changes over shared candidate tokens across audio-visual conditions, using optimal transport to match student predictions to those of the teacher under complete audio-visual input. We also construct OmniMeld-20K for domain-specialized teacher training. The dataset spans four capability domains, with responses structured into evidence, reasoning, and answer sections and verified through consistency checks and media-based review. Experiments on audio-visual and general video understanding benchmarks demonstrate competitive teacher performance among similarly sized open-source models. The student improves over its base model across all evaluated benchmarks and surpasses the teachers&#39; base model on several benchmarks.
-
-## Branch and Consolidate: A Unified Recipe for Multi-Teacher On-Policy Distillation
-
-- **arXiv**: [2611.32515](https://arxiv.org/abs/2611.32515)
-- **类别**: 📌 其他（其他 / 待人工分类）
-- **匹配关键词**: on-policy distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Specialists post-trained from a shared checkpoint acquire complementary capabilities, and multi-teacher on-policy distillation (MOPD) can consolidate them into a single model. However, we find that existing consolidation methods, from weight merging to MOPD, fall short when specialists diverge substantially from the shared checkpoint, whereas prior studies mostly examine specialists that remain close to it. We present a unified recipe for multimodal MOPD that consolidates such specialists back into the single student they branched from. The recipe specifies initialization, data selection, balanced supervision across teachers, and preservation of existing capabilities for consolidation, together with a targeted refinement stage for capabilities that still lag behind their specialists. In an industrial setting with six specialists, the student closely approaches each specialist in its own domain and surpasses the perception specialist. It recovers 97.0% of their average gain, compared with 79.8% for IM-MOPD. In the fully open five-domain setting with Qwen3-4B, our method recovers 95.7% of the specialists&#39; average gain after consolidation and 97.5% after refinement, compared with 94.1% for IM-MOPD. We further analyze the full pipeline through mechanism ablations and training dynamics, providing practical guidance for diagnosing incomplete consolidation. Code will be released.
-
-## STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation
-
-- **arXiv**: [2611.32472](https://arxiv.org/abs/2611.32472)
-- **类别**: 🖼️ 多模态（多模态 OPD）
-- **匹配关键词**: on-policy distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Vision-language models often rely on global context and language priors while overlooking answer-determining local details. Privileged visual on-policy self-distillation supervises full-image student rollouts using a frozen teacher that views high-resolution evidence crops. Yet our cross-scale diagnostics show that models retain over half of their full-image accuracy when local evidence is completely masked, indicating that single-image correctness does not guarantee reliance on local evidence, while the need for visual correction also varies across tokens with their spatial attention states. We propose STAR, a visual on-policy self-distillation framework combining independent counterfactual dual-world rollouts with spatial-attention-guided target reconstruction. Local image editing constructs paired worlds with identical questions and backgrounds but distinct answer-determining facts, where a shared student samples trajectories independently to expose contextual shortcuts under image-consistent prefixes. Within each world, the teacher contrasts real and mean-color crops to determine the visual correction direction, while the divergence between student image attention and a teacher-centroid spatial reference adaptively controls token-wise target log-probability reconstruction. Without auxiliary attention losses or test-time tool overhead, STAR improves Qwen3.5 across scales by up to 8.04 percentage points in average accuracy over initialization across six fine-grained benchmarks, reaches OPSD&#39;s final accuracy $4.7\times$ faster, and generalizes to out-of-domain reasoning tasks.
-
-## Describe, Don&#39;t Ask: Caption-Driven On-Policy Distillation for Fine-Grained Visual Perception
-
-- **arXiv**: [2611.32463](https://arxiv.org/abs/2611.32463)
-- **类别**: 🖼️ 多模态（多模态 OPD）
-- **匹配关键词**: on-policy distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Vision-language models (VLMs) often recognize fine-grained details more accurately in a relevant crop than in the full image. Multimodal on-policy distillation (OPD) methods exploit this by transferring the advantage of a crop-view teacher to a full-image student. However, their supervision relies on region-specific questions curated through an elaborate synthesis pipeline, which brings three weaknesses: (1) every region needs a question--answer pair written exclusively for it, locking training into costly QA curation that is hard to scale to unlabeled images; (2) all rollouts of a region answer the same question, so the teacher supervises only the details it asks about, leaving other visual elements in the region unsupervised; and (3) every question presupposes that its target exists, so the student becomes prone to answering even when the target is absent. In this paper, we study how to turn unlabeled images into broad visual supervision through multi-aspect self-description and privileged-view distillation, and propose CaptionOPD, which replaces tailored questions with a fixed set of image-agnostic caption prompts, ranging from general descriptions to focused captions of parts, colors, counts, text, and layout. The rollouts of a region receive different prompts, so the teacher supervises various aspects of the region. Moreover, because caption prompts mask the model to describe what is visible instead of querying a specific target, they avoid presupposing what the region contains. Using the model itself as the crop-view teacher, CaptionOPD requires no questions, no answers, and no larger model annotations: only images and region boxes. Experiments show that, trained on the same images and regions, CaptionOPD outperforms prior OPD methods across multiple fine-grained and general perception benchmarks.
-
-## The Teacher Is Already Inside: Self-Distilling Looped Language Models Beyond Their Last Loop
-
-- **arXiv**: [2611.32452](https://arxiv.org/abs/2611.32452)
-- **类别**: 🔬 白盒OPD（白盒 OPD / 细粒度）
-- **匹配关键词**: self-distill
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Looped language models apply one shared transformer stack several times per token, and every loop is readable through the shared language-model head. Post-training them is hard. Reward-only reinforcement learning needs a verifier and learns from one sparse signal per response; spreading the reward over loops collapses the entropy of every loop; and cross-loop self-
-
-## VC-OPD: Learning to See What Matters via Visual Cue On-Policy Self-Distillation
-
-- **arXiv**: [2611.32292](https://arxiv.org/abs/2611.32292)
-- **类别**: 🖼️ 多模态（多模态 OPD）
-- **匹配关键词**: on-policy self-distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Visual On-Policy Distillation (OPD) commonly uses cropped or zoomed-in image regions as teacher-side privileged information to improve fine-grained perception in small Multimodal Large Language Models (MLLMs). However, local pixel-level cues are insufficient for complex visual reasoning that requires global structure, spatial relationships, and high-level semantics. We propose Visual Cue On-Policy Self-Distillation (VC-OPD), which extends teacher-side privileged information beyond local image regions to question-conditioned visual cues. Advanced MLLMs generate cues capturing key visual details, structural relationships, and semantic evidence needed to answer each question. A multi-stage quality filtering process selects reliable cues, which are provided only to the teacher during training. This enables informative token-level supervision along student-generated trajectories, helping the student learn to identify and reason over critical evidence directly from the original image. No additional information is required at inference time. Since advanced MLLMs are used only for visual cue generation, VC-OPD is compatible with both open-weight and proprietary black-box models. Experiments on STEM and general visual reasoning benchmarks show consistent improvements across model scales over reinforcement learning and on-policy distillation baselines. Notably, a 4B model trained with VC-OPD outperforms many baselines with 8B or more parameters, demonstrating effective capability transfer through question-conditioned visual cues.
-
-## Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distillation or Reinforcement Learning?
-
-- **arXiv**: [2611.32131](https://arxiv.org/abs/2611.32131)
-- **类别**: 📌 其他（其他 / 待人工分类）
-- **匹配关键词**: on-policy distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Large language models have shown strong capabilities on complex tasks, yet how to control their reasoning effort remains a significant challenge for practical deployment. This paper provides a systematic investigation of reasoning-effort training, contrasting reinforcement learning (RL) with on-
-
-## DexOPD: Dual-Extrapolation On-Policy Distillation for Diffusion Models
-
-- **arXiv**: [2611.31969](https://arxiv.org/abs/2611.31969)
-- **类别**: 🖼️ 多模态（扩散模型 / 视觉）
-- **匹配关键词**: on-policy distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Flow-based diffusion models have become a mainstream paradigm for text-to-image generation, where task-specific post-training produces specialist models with complementary strengths. Multi-teacher on-
-
-## Contrastive On-Policy Self-Distillation for LLM Unlearning
-
-- **arXiv**: [2611.31932](https://arxiv.org/abs/2611.31932)
-- **类别**: 📌 其他（其他 / 待人工分类）
-- **匹配关键词**: on-policy self-distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Large language model unlearning aims to remove the influence of designated training data while preserving unrelated model capabilities. Existing likelihood-based methods commonly optimize against fixed forget sequences, providing only negative supervision on what the model should not generate and overlooking the states visited by the evolving unlearned
-
-## scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation
-
-- **arXiv**: [2611.31257](https://arxiv.org/abs/2611.31257)
-- **类别**: 📌 其他（其他 / 待人工分类）
-- **匹配关键词**: on-policy self-distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Motivation: Large language models (LLMs) have shown promise for single-cell annotation, but existing training methods mainly rely on scalar outcome rewards that provide limited supervision for intermediate biological reasoning. Batch-level annotation is particularly challenging because it requires jointly resolving local cell identities and a global one-to-one matching constraint, such that one local error can affect the entire assignment. Moreover, a single inference pass provides insufficient evidence for locating uncertain predictions. These limitations call for fine-grained reasoning supervision during training and uncertainty-aware refinement during inference. Results: To address these challenges, we propose scOPD, an on-
