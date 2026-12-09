@@ -1,9 +1,9 @@
 # 📚 arXiv 新论文（自动拉取）
 
-> 拉取时间：2026-12-09 07:57 GMT+8
+> 拉取时间：2026-12-09 10:16 GMT+8
 
 
-**共 31 篇**
+**共 30 篇**
 
 | # | arXiv | 标题 | 类别 | 匹配关键词 |
 |---|-------|------|------|-----------|
@@ -37,7 +37,6 @@
 | 28 | [2612.01081](https://arxiv.org/abs/2612.01081) | Student Decisions Also Matter in On-Policy Distillation | 📌 其他 | on-policy distillation |
 | 29 | [2612.00724](https://arxiv.org/abs/2612.00724) | RAVO: Reliability-Aware Visual On-Policy Distillation | 🖼️ 多模态 | on-policy distillation |
 | 30 | [2612.00078](https://arxiv.org/abs/2612.00078) | AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Rep… | 🤖 Agent | on-policy distillation |
-| 31 | [2611.40952](https://arxiv.org/abs/2611.40952) | Progress-Aware On-Policy Distillation for Multimodal Agents | 🖼️ 多模态 | on-policy distillation |
 
 ---
 
@@ -400,15 +399,3 @@ Visual on-policy distillation transfers fine-grained perceptual knowledge from a
 
 ### Abstract
 On-policy distillation (OPD) trains a student on its own samples with dense supervision from a teacher, but for multi-turn agents every update must interact with the environment. Prefix replay avoids this cost. It replays histories recorded by the teacher, lets the student generate output for the current turn only, and queries the teacher at each token position. Each replayed state, however, joins two segments from different sources: the replayed history may be one the student would rarely reach, and the teacher may assign low probability to the tokens the student has already generated in that turn. We propose AdaOPD, an adaptive on-policy distillation method for multi-turn agents trained with prefix replay. Its adaptivity has two components: adaptive history sampling decides which replayed histories the student trains on, and adaptive token weighting scales supervision at each position in the student&#39;s output for the current turn. Both components follow from a KL projection over states that pair a replayed history with the tokens already generated in the current turn, whose solution factorizes into a history weight, a tempered student-to-teacher likelihood ratio on recorded teacher outputs, and a token-prefix weight, a tempered teacher-to-student ratio on the student&#39;s preceding tokens. The history weight decides which records are replayed and the token-prefix weight scales per-token KL supervision. We evaluate AdaOPD on mathematical reasoning with a Python interpreter, distilling Qwen3-30B-A3B-Instruct into Qwen3-8B. AdaOPD achieves a state-of-the-art macro-average accuracy across six benchmarks. Including the amortized cost of replay-pool scoring, AdaOPD reduces rollout time per update by an estimated 75% compared with fully online OPD.
-
-## Progress-Aware On-Policy Distillation for Multimodal Agents
-
-- **arXiv**: [2611.40952](https://arxiv.org/abs/2611.40952)
-- **类别**: 🖼️ 多模态（多模态 OPD）
-- **匹配关键词**: on-policy distillation
-- **作者**: 
-- **提交日期**: 
-- **主分类**: 
-
-### Abstract
-Standard on-policy distillation (OPD) applies a uniform objective across student-visited states. In long-horizon multimodal tasks, however, local teacher alignment can become decoupled from realized student progress. We identify \emph{low-progress continuation}, where compact agents continue searching or invoking tools without meaningfully updating their answer state. We present \textbf{$\Delta$-OPD}, a progress-aware distillation method that conditions teacher supervision on the student&#39;s realized progress. We quantify progress through the magnitude of the step-wise change in \emph{answer readiness}, which measures the student&#39;s support for the reference answer at its current state. $\Delta$-OPD retains reverse KL for progressing interactions and applies forward KL to low-progress interactions to strengthen supervision on teacher-supported alternatives. For verified-success trajectories, it masks low-progress continuation losses when readiness exceeds the trajectory-specific successful-answer reference. The method operates entirely on student-generated trajectories, requires no additional rollouts, and introduces no inference-time overhead. Experiments on OmniGAIA, VideoDR, and VisualSimpleQA show improved average accuracy for both Qwen3.5-4B and Qwen3.5-2B students. On OmniGAIA, $\Delta$-OPD improves Qwen3.5-4B accuracy from \textbf{40.8\%} under standard OPD to \textbf{45.4\%}, while reducing the budget-exhaustion rate from \textbf{15.3\%} to \textbf{9.8\%}, a relative reduction of \textbf{35.9\%}. Ablation studies show that selecting where to apply forward KL matters beyond its overall frequency, while readiness-based masking provides further gains. Code is provided in the supplementary material.
